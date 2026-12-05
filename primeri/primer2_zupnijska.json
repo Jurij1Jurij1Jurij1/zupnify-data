@@ -14,7 +14,7 @@
     "website": "https://www.example2.com"
   },
   "donation_iban": "SI56 0123 4567 8901 234",
-  "announcements_url": "https://treved.dev/oznanila-primer.txt",
+  "announcements_url": "https://raw.githubusercontent.com/Jurij1Jurij1Jurij1/zupnify-data/refs/heads/main/primeri/oznanila_primer2.md",
   "mass_schedule": [
     {
       "day_of_week": "SUNDAY",
