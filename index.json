@@ -1,10 +1,14 @@
 {
-  "version": 1,
-  "last_updated": "2026-10-29.json",
+  "version": 2,
+  "last_updated": "2026-12-05.json",
   "parishes": [
     {
       "id": "1",
       "config_url": "https://treved.dev/primer_zupnijske.json"
+    },
+    {
+      "id": "2",
+      "config_url": "https://raw.githubusercontent.com/Jurij1Jurij1Jurij1/zupnify-data/refs/heads/main/primeri/primer2_zupnijska.json"
     }
   ]
 }
