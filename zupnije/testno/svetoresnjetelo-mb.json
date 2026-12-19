@@ -14,7 +14,7 @@
     "website": "https://www.svetoresnjetelo.si/"
   },
   "donation_iban": "SI56 0451 5000 3004 792",
-  "announcements_url": "DOPOLNI_Z_RAW_POVEZAVO_DO_OZNANIL",
+  "announcements_url": "https://raw.githubusercontent.com/Jurij1Jurij1Jurij1/zupnify-data/refs/heads/main/zupnije/testno/svetoresnjetelo-oznanila-primer.md",
   "mass_schedule": [
     {
       "day_of_week": "SUNDAY",
